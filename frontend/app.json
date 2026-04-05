@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Elderly Care App",
+    "slug": "elderly-care-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "../myApp/assets/images/icon.png",
+    "userInterfaceStyle": "light",
+    "host": "lan",
+    "splash": {
+      "image": "../myApp/assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A1929"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.elderlycare.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "../myApp/assets/images/android-icon-foreground.png",
+        "backgroundColor": "#0A1929"
+      },
+      "package": "com.elderlycare.app"
+    },
+    "web": {
+      "favicon": "../myApp/assets/images/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "../myApp/assets/images/notification-icon (2).png",
+          "color": "#0A1929"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Elderly Care to access your camera for face recognition login."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndInUsePermission": "Allow Elderly Care to access your location for emergency SOS."
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
